@@ -152,7 +152,13 @@ List of currently available options
  - **MEANING:**
 
    This option runs a mendelian inheritance check (e.g. opposing homozygous in close relatives) among all genotyped samples, following the pedigree file provided by the user.
-   **IMPORTANT NOTE** *The total number of SNPs considered and, as a consequence, also the final % of mendelian errors, are those autosomal SNPs that are homozygous in BOTH individuals. For example, if individual (1) has 3 SNPs: AA AB 00 (homozygous for A allele for the first SNP, heterozygous on the second SNP, and with missing alleles in the third SNP) and individual (2) has the following genotype for those 3 SNPs: BB BB BB (homozygous for the B allele in all three SNPs), the % of mendelian error will be 100%: only the first SNP is considered – and it is an opposing homozygote - whereas the second (one heterozygote) and the third (one missing call) are NOT.*
+
+   **IMPORTANT NOTE** The total number of SNPs considered and, as a consequence, also the final % of mendelian errors, are those autosomal SNPs that are homozygous in BOTH individuals. For example, if: 
+
+   `individual (1) genotypes are : AA AB 00 (hom AA for SNP1, het on SNP2, and missing on SNP3)`
+   `individual (2) genotypes are : BB BB BB (hom BB for SNPs1,2 and 3)`
+
+   , then the % of mendelian error will be 100%, as only the first SNP is considered for calculation and SNP1 is an opposing homozygote (AA in Ind1 and BB in Ind2).
 
  - **SOFTWARE USED:**
 
@@ -208,7 +214,13 @@ List of currently available options
  - **MEANING:**
 
    This option runs an **UNINFORMATIVE** (e.g. all genotyped samples are cross-checked)  mendelian inheritance check (e.g. opposing homozygous in close relatives). Usually, many users need to check their genotypes in search of unexpected replicates or close-relatives (e.g. sampling/lab errors). This option allows to cross-check all individuals, and report only those below a certain user-defined threshold (see PARAMETER FILE OPTIONS).
-   **IMPORTANT NOTE** *The total number of SNPs considered and, as a consequence, also the final % of mendelian errors, are those autosomal SNPs that are homozygous in BOTH individuals. For example, if individual (1) has 3 SNPs: AA AB 00 (homozygous for A allele for the first SNP, heterozygous on the second SNP, and with missing alleles in the third SNP) and individual (2) has the following genotype for those 3 SNPs: BB BB BB (homozygous for the B allele in all three SNPs), the % of mendelian error will be 100%: only the first SNP is considered – and it is an opposing homozygote - whereas the second (one heterozygote) and the third (one missing call) are NOT.*
+
+   **IMPORTANT NOTE** The total number of SNPs considered and, as a consequence, also the final % of mendelian errors, are those autosomal SNPs that are homozygous in BOTH individuals. For example, if: 
+
+   `individual (1) genotypes are : AA AB 00 (hom AA for SNP1, het on SNP2, and missing on SNP3)`
+   `individual (2) genotypes are : BB BB BB (hom BB for SNPs1,2 and 3)`
+
+   , then the % of mendelian error will be 100%, as only the first SNP is considered for calculation and SNP1 is an opposing homozygote (AA in Ind1 and BB in Ind2).
 
  - **SOFTWARE USED:**
 

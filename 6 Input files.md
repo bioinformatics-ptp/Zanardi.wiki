@@ -1,29 +1,9 @@
 ##PLINK PED/MAP FILE FORMATS:
 Zanardi accepts single or multiple PLINK ped/map file couples, which should be included in the INPUT_PED and INPUT_MAP variables of the parameter file. For specifics about PLINK [ped/map] format, please visit PLINK software web page http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#ped. 
 Note that [transposed/long/binary] PLINK formats are not accepted as input file in Zanardi. 
-The general (important) rule is that Zanardi will read each value in the INPUT_PED and link it to the value in the same position in INPUT_MAP. Some simple examples:
- - **Single PLINK file couple**: One PED and one MAP file couple are specified in the variables INPUT_PED and INPUT_MAP of the parameter file. Imagine you have 2 files: geno.ped and geno.map in a folder named /home/myplink_files. The parameter file should look like this:
-
- `INPUT_PED=/home/myplink_files/geno.ped`
- `INPUT_MAP=/home/myplink_files/geno.map`
-
- - **Multiple PLINK file couples**: If more than one PLINK file couples are analysed together, filenames should simply be comma separated. An infinite number of [PED/MAP] files are allowed. It is important that A) the number of files in INPUT_PED and INPUT_MAP are the same; B) each PED file has its corresponding MAP file in the same position (see example below). For example, following the above example, if the same folder also contains a genoHD.ped and genoHD.map file couple, and the user wishes to analyse all geno[.ped/.map] and genoHD[.ped/.map] files together, the parameter file should now look like this:
-
- `INPUT_PED=/home/myplink_files/geno.ped,/home/myplink_files/genoHD.ped`
- `INPUT_MAP=/home/myplink_files/geno.map,/home/myplink_files/genoHD.map`
-
-When multiple files are provided, Zanardi will automatically merge all files using default PLINK merge functionalities (--merge-mode 1). This means only consensus calls are retained, whereas all conflicting calls are set to missing (see PLINK --merge option for further information). 
-
-*NOTE: Zanardi does not check for consistency of SNPs, as PLINK already takes care of that. Zanardi will only automatically check PLINK log file(s) and stop if an error message is given. Thus, it is up to the user (e.g. you!) to check if alleles are coded consistently, and if ped/map files are correct!*
 
 ##705 FILE FORMATS:
-Generally, this is a format useful to cattle breeder associations. "Interbull 705" format is a file format for the International Genomic Evaluation. It is a known and common format for most major cattle breeder associations (at least those participating to the Gene2farm project). Zanardi accepts single or multiple "Interbull 705" files, which should be included in the INPUT_705 and INPUT_705_MAP variables of the parameter file. Please note that, conversely to PLINK, it is not required to have the same number of INPUT_705 and INPUT_705_MAP files, since multiple SNP arrays (e.g. densities) could be present in a single 705 file. In fact, Zanardi will create one plink file for each SNP array, and then merge all into a single file. In any case, Zanardi expects a map for each of the arrays present in the INPUT_705 file(s).
- - **Single Interbull 705 file**: A single 705 file can contain individuals genotyped with one or more arrays. magine you have a genotype 705 file: geno705.txt, which contains individuals genotyped with 3 different arrays. Therefore, 3 “index” or “map” files are required in the INPUT_705_MAP variable (one for each array, let’s say: Index1.txt, Index2.txt and Index3.txt). All files are stored in a folder named /home/my705_files. The parameter file should look like this:
-
- `INPUT_705=/home/my705_files/geno705.txt`
- `INPUT_705_MAP=/home/my705_files/Index1.txt,/home/my705_files/Index2.txt,/home/my705_files/Index3.txt`
-
- - **Multiple Interbull 705 file**: Similarly to what described for multiple PLINK files, multiple 705 files are accepted, by comma-separating the names of the files to be analysed.
+Generally, this is a format useful to cattle breeder associations. "Interbull 705" format is a file format for the International Genomic Evaluation. It is a known and common format for most major cattle breeder associations (at least those participating to the Gene2farm project). Zanardi accepts single or multiple "Interbull 705" files, which should be included in the INPUT_705 and INPUT_705_MAP variables of the parameter file. Please note that, conversely to PLINK, it is not required to have the same number of INPUT_705 and INPUT_705_MAP files, since multiple SNP arrays (e.g. densities) could be present in a single 705 file. In fact, Zanardi will create one plink file for each SNP array, and then merge all into a single file. In any case, Zanardi expects a map, **sorted by the SNP index**, for each of the arrays present in the INPUT_705 file(s). _Map sorting is extremely important, as Zanardi will assume the order of markers is as it is shown in the map (just like it does for PLINK map files)._
 
 *NOTE: all samples with a number of SNP not matching any of the INPUT_705_MAP files provided will be excluded from the analyses (a big warning message will be shown, and a file with a list of excluded samples will be created).*
 
