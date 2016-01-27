@@ -27,15 +27,10 @@ We’re working on it… if you wish to cite this tool, please cite the github a
  - LinkedIn: https://www.linkedin.com/pub/filippo-biscarini/65/279/600
  - ResearchGate: https://www.researchgate.net/profile/Filippo_Biscarini
 
-
-**Alessandra Stella** is the Chief Scientific Officer at Parco Tecnologico Padano (PTP) and a Research fellow at IBBA-CNR National Research Council, Italy.
- - Linkedin: https://www.linkedin.com/pub/alessandra-stella/10/9b7/599
- - ResearchGate: http://www.researchgate.net/profile/Alessandra_Stella
-
 **Ezequiel L. Nicolazzi** is the Technical manager of the Bioinformatics core facility of Parco Tecnologico Padano (PTP), Italy. 
  - LinkedIn: https://it.linkedin.com/pub/ezequiel-luis-nicolazzi/30/34/792 
  - ResearchGate: https://www.researchgate.net/profile/Ezequiel_Nicolazzi 
 
 ##1.E. ACKNOWLEDGMENTS
-The research leading to these results has received funding from the European's Union Seventh Framework Programme for research, technological development and demonstration under grant agreement 289592 - Gene2Farm (www.gene2farm.eu). 
+The research leading to these results has received funding from the European's Union Seventh Framework Programme for research, technological development and demonstration under grant agreement 289592 - Gene2Farm (www.gene2farm.eu), from the FACCE-ERA-NET ClimGen project and from the Italian research project “GenHome”.
 
