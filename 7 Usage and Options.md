@@ -156,6 +156,7 @@ List of currently available options
    **IMPORTANT NOTE** The total number of SNPs considered and, as a consequence, also the final % of mendelian errors, are those autosomal SNPs that are homozygous in BOTH individuals. For example, if: 
 
    `individual (1) genotypes are : AA AB 00 (hom AA for SNP1, het on SNP2, and missing on SNP3)`
+
    `individual (2) genotypes are : BB BB BB (hom BB for SNPs1,2 and 3)`
 
    , then the % of mendelian error will be 100%, as only the first SNP is considered for calculation and SNP1 is an opposing homozygote (AA in Ind1 and BB in Ind2).
@@ -218,6 +219,7 @@ List of currently available options
    **IMPORTANT NOTE** The total number of SNPs considered and, as a consequence, also the final % of mendelian errors, are those autosomal SNPs that are homozygous in BOTH individuals. For example, if: 
 
    `individual (1) genotypes are : AA AB 00 (hom AA for SNP1, het on SNP2, and missing on SNP3)`
+
    `individual (2) genotypes are : BB BB BB (hom BB for SNPs1,2 and 3)`
 
    , then the % of mendelian error will be 100%, as only the first SNP is considered for calculation and SNP1 is an opposing homozygote (AA in Ind1 and BB in Ind2).
