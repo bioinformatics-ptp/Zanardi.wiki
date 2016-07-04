@@ -6,7 +6,7 @@ This pipeline heavily relies on multiple-purpose software coded by other researc
 The name of this tool is inspired to our personal hero: Alex Zanardi ( http://en.wikipedia.org/wiki/Alex_Zanardi), an outstanding person, a racing champion, a Paralympic gold medalist and a true ironman, among other qualities. Although his life is a great inspiration per se, this tool was named upon him because we wanted something that was fast, robust and that could help people overcome the struggle of... genomic analyses. Pretty close to someone like him! If you are interested in knowing more about his inspiring life, you should read the book: "Alex Zanardi: My Sweetest Victory". You won’t regret it.
  
 ##1.C. ZANARDI FOR WINDOWS USERS
-Zanardi can be used also by Windows users.. with just a few tricks. Users should install a linux virtual machine (don't worry, it's not THAT difficult), and install git and R in it. This will take ~1 hour of your time, but the benefits are AWESOME! :-) A step-by-step guide is provided [(here)](Images/Install_VM.pdf)
+Zanardi can be used also by Windows users.. with just a few tricks. Users should install a linux virtual machine (don't worry, it's not THAT difficult), and install git and R in it. This will take ~1 hour of your time, but the benefits are AWESOME! :-) A step-by-step guide is provided [here](Images/Install_VM.pdf). Slides of a step-by-step example of the use of Zanardi (and some other software) can be found [here](Images/Nicolazzi_2practicals.pdf).
 
 
 ##1.D. HOW TO CITE ZANARDI
