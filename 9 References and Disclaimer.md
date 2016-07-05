@@ -25,4 +25,4 @@ This pipeline is for research and has not a commercial intent, but it can be fre
 Alessandro (Alex) Zanardi was not involved in anything related to this pipeline. We just named this tool after him as a tribute to a great man with an inspiring life. Alex Zanardi nor his foundation, however, are responsible of any aspect regarding this pipeline.
 Some of the authors of this tool were funded by the Gene2farm, ClimGen and GenHome projects, which was financed with support from the European Commission or the Italian Government. However, the European Commission, the Italian Government nor the partners of the projects involved can be held responsible for any information contained in this website.
 The authors of this pipeline are not responsible for ANY output, modification or result obtained from it.
-For bug report, feedback and questions (PLEASE read the carefully this manual before sending your question) contact: ezequiel.nicolazzi@ptp.it.
+For bug report, feedback and questions (PLEASE read the carefully this manual before sending your question) contact: gabriele.marras@ptp.it or ezequiel.nicolazzi@ptp.it.

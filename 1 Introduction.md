@@ -10,7 +10,9 @@ Zanardi can be used also by Windows users.. with just a few tricks. Users should
 
 
 ##1.D. HOW TO CITE ZANARDI
-We’re working on it… if you wish to cite this tool, please cite the github address and its authors.
+If you find this software useful, please cite: 
+ - **Marras G., Rossoni A., Schwarzenbacher H., Biffani S., Biscarini F., Nicolazzi E.L. (2016) Zanardi: an open-source pipeline for multiple-species genomic analysis of SNP array data. Animal Genetics (in press)**
+
 
 ##1.E. WHO ARE WE?
 **Gabriele Marras** is a post-doc researcher at Parco Tecnologico Padano (PTP), Italy.  

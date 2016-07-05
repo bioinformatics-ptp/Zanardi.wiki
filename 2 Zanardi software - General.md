@@ -13,5 +13,5 @@ Please remember that the “[GOOD NEWS]:” message means the step or the analys
 Zanardi is almost completely written in Python 2.7+. We strongly advise using Python 2.7+ when running Zanardi as earlier versions are not officially supported. In addition, Zanardi uses a few R scripts, mainly to obtain nice graphs using the ggplot2 library (the default plot library was too basic), and a single bash script for the download of third-party software. Except for these few exceptions, everything in Zanardi can be read or modified python programmer with average skills. Java 1.7+ is a further requirement for any analysis using Beagle. 
 A deliberate design choice was to use only Python’s built-in libraries to reduce the dependencies of the whole structure to a minimum and so enhance user-friendliness. Therefore we ask all contributors to follow this design choice when contributing their own code. 
 Zanardi was developed under CentOS, but it should work with any Linux/Unix and Mac distribution.
-To report a bug in any aspect of Zanardi, please contact ezequiel.nicolazzi@ptp.it .
+To report a bug in any aspect of Zanardi, please contact gabriele.marras@ptp.it or ezequiel.nicolazzi@ptp.it
 
